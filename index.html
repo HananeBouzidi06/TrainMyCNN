@@ -227,14 +227,20 @@ header{
 }
 .arrow{
   font-size:2rem;
+  line-height:1;
   color:var(--blue);
   align-self:center;
   text-shadow:0 2px 10px rgba(36,150,237,.25);
-  animation:arrFloat 2.2s ease-in-out infinite
+  animation:arrFloatX 2.2s ease-in-out infinite
 }
-@keyframes arrFloat{
+.arrow::before{content:"➜"}
+@keyframes arrFloatX{
   0%,100%{transform:translateX(0);color:var(--blue)}
   50%{transform:translateX(4px);color:var(--yellow-d)}
+}
+@keyframes arrFloatY{
+  0%,100%{transform:translateY(0);color:var(--blue)}
+  50%{transform:translateY(4px);color:var(--yellow-d)}
 }
 
 section{
@@ -396,7 +402,8 @@ footer b{
 /* Tablet & Mobile */
 @media(max-width:900px){
   .flow{grid-template-columns:1fr;padding:16px;gap:12px}
-  .arrow{transform:rotate(90deg);justify-self:center;font-size:1.65rem}
+  .arrow{justify-self:center;font-size:1.75rem;animation:arrFloatY 2s ease-in-out infinite}
+  .arrow::before{content:"↓"}
   header{padding:14px 18px}
   section{padding:16px}
 }
@@ -454,7 +461,7 @@ footer b{
 <header><div class="logo">👁 TrainMy<span>CNN</span></div><div class="slogan">Build Your Dataset. Train Your CNN. Test Your Intelligence.</div></header>
 <div class="flow">
 <section><h2><i>1</i>Classes</h2><div id="classes"></div><button class="g" id="addc">+ Add class</button></section>
-<div class="arrow">➜</div>
+<div class="arrow" aria-hidden="true"></div>
 <section><h2><i>2</i>Train</h2>
 <div class="card" style="border-left-color:var(--yellow)">
  <h3 style="margin:0 0 10px">⚙️ Training Settings</h3>
@@ -469,7 +476,7 @@ footer b{
 <div class="msg" id="msg"></div><div id="st">Waiting</div><div class="bar pb"><i id="pb"></i></div>
 <canvas id="ca" height="165"></canvas><canvas id="cl" height="165"></canvas>
 <p class="cnt">Real CNN: Conv→Pool→Conv→Pool→Flatten→Dense→Dropout→Softmax, trained in your browser on 64×64 images. 20% of images are kept for validation.</p></section>
-<div class="arrow">➜</div>
+<div class="arrow" aria-hidden="true"></div>
 <section><h2><i>3</i>Preview</h2>
 <div class="row"><button class="g" id="pup">⬆ Upload image</button><button class="g" id="pcam">📷 Live webcam</button></div>
 <input type="file" id="pf" accept="image/jpeg,image/png,image/webp" hidden><video id="pv" autoplay muted playsinline style="display:none"></video>
