@@ -1,30 +1,28 @@
 # TrainMyCNN 🧠
 
-An interactive CNN image classification application.
+An interactive CNN image classification application running directly in the browser.
 
 ## Features
 - Create custom image classes.
-- Upload training images.
-- Train a CNN directly in the browser.
+- Upload training images or capture samples via webcam.
+- Train a CNN directly in the browser (`64×64` images with validation split).
 - Customize training settings:
   - Epochs
   - Batch Size
   - Learning Rate
   - Early Stopping
-  - Data Augmentation
-- Visualize Accuracy and Loss.
-- Test the trained model with new images.
+  - Data Augmentation (Horizontal Flip)
+- Visualize Training & Validation Accuracy and Loss in real time.
+- Test the trained model with new uploaded images or live webcam.
 - Export the trained model.
 
 ## Technologies
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - TensorFlow.js
 - Chart.js
-## Lien du projet :
-https://trainmycnn.vercel.app/
 
 ## Developed by
-Hanane Bouzidi
+**Hanane Bouzidi**  
 Intelligence Artificielle – Option Développeur Big Data
