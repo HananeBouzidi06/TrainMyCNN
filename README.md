@@ -26,3 +26,5 @@ An interactive CNN image classification application running directly in the brow
 ## Developed by
 **Hanane Bouzidi**  
 Intelligence Artificielle – Option Développeur Big Data
+## lien du port :
+http://127.0.0.1:5502/
